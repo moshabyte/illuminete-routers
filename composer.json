@@ -1,0 +1,22 @@
+{
+    "name": "illuminete/routers",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Illuminete\\Routers\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {},
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Illuminete\\Routers\\RouterServiceProvider"
+            ],
+            "aliases": {
+              
+            }
+        }
+    }
+}
